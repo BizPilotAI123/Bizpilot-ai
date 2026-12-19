@@ -123,19 +123,137 @@ document.getElementById("ideaResult").innerText=
 "4. A subscription-based service for people interested in "+x+".\n\n"+
 "Research your market and test demand before investing.";
 }
-function plan(){
+function plan(){function plan(){
+
 let b=document.getElementById("business").value.trim();
 let c=document.getElementById("customer").value.trim();
-if(!b||!c){alert("Please complete both fields.");return;}
-document.getElementById("planResult").innerText=
-"BUSINESS PLAN STARTER\n\n"+
-"Business: "+b+"\n"+
-"Target customers: "+c+"\n\n"+
-"1. Problem: What problem will your business solve?\n"+
-"2. Solution: Describe your product or service.\n"+
-"3. Marketing: Reach customers through social media and partnerships.\n"+
-"4. Revenue: Decide how customers will pay.\n"+
-"5. Next step: Interview potential customers and test your idea.";
+
+if(!b||!c){
+alert("Please complete both fields.");
+return;
+}
+
+let result = `
+🚀 PROFESSIONAL BUSINESS PLAN
+
+BUSINESS NAME
+${b}
+
+TARGET MARKET
+${c}
+
+━━━━━━━━━━━━━━━━━━
+
+1. EXECUTIVE SUMMARY
+
+${b} aims to serve ${c} by offering valuable products or services that address their needs.
+
+The business will focus on quality, customer satisfaction and sustainable growth.
+
+2. MARKET OPPORTUNITY
+
+Research the demand for your products or services among ${c}.
+
+Identify:
+• Customer needs and preferences.
+• Current market trends.
+• Existing competitors.
+• Opportunities competitors are missing.
+
+3. PRODUCTS AND SERVICES
+
+Develop products or services that solve real customer problems.
+
+Focus on:
+• Quality.
+• Affordability.
+• Attractive presentation.
+• Reliable customer service.
+
+4. COMPETITOR ANALYSIS
+
+Identify at least three competitors.
+
+Compare:
+• Their prices.
+• Product quality.
+• Customer reviews.
+• Marketing strategies.
+
+Find ways ${b} can offer something different.
+
+5. MARKETING STRATEGY
+
+Reach ${c} through:
+
+• Instagram marketing.
+• TikTok videos.
+• Facebook advertising.
+• WhatsApp Business.
+• Influencer partnerships.
+• Customer referrals.
+
+6. PRICING STRATEGY
+
+Calculate your product costs, operating expenses and desired profit margin before setting prices.
+
+Compare your prices with similar businesses.
+
+7. FINANCIAL PLANNING
+
+List your expected expenses:
+
+• Starting capital.
+• Product or service costs.
+• Marketing expenses.
+• Delivery and transportation.
+• Operating expenses.
+
+Calculate:
+
+Revenue = Number of sales × Selling price
+
+Profit = Revenue − Total expenses
+
+Create realistic forecasts after researching actual costs and demand.
+
+8. GROWTH STRATEGY
+
+First 3 months:
+• Launch the business.
+• Find your first customers.
+• Collect customer feedback.
+
+Months 4–6:
+• Improve products and services.
+• Build brand awareness.
+• Encourage repeat purchases.
+
+Months 7–12:
+• Explore new markets.
+• Introduce new products.
+• Develop partnerships.
+
+9. IMMEDIATE ACTION PLAN
+
+1. Research your target customers.
+2. Study your competitors.
+3. Choose your products or services.
+4. Calculate your starting costs.
+5. Test your idea with potential customers.
+6. Launch and measure your results.
+
+━━━━━━━━━━━━━━━━━━
+
+Prepared by BizPilot AI
+Your Ideas. Your Business. Your Future.
+
+NOTE: This is an AI-free planning template, not verified market research or a financial forecast. Validate all assumptions before investing.
+`;
+
+document.getElementById("planResult").innerText=result;
+
+}
 }
 function marketing(){
 let p=document.getElementById("product").value.trim();
