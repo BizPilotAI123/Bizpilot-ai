@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BizPilot AI | Build Your Future</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:#090d20;color:white;
+}
+header{
+ padding:20px 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ background:#111831;
+}
+.logo{font-size:23px;font-weight:bold;color:#a78bfa}
+nav a{color:white;text-decoration:none;margin-left:12px;font-size:13px}
+.hero{text-align:center;padding:75px 20px 55px}
+.hero h1{font-size:38px;margin-bottom:15px}
+.hero h1 span{color:#a78bfa}
+.hero p{color:#bdc5db;line-height:1.6}
+button{
+ background:linear-gradient(90deg,#635bff,#a855f7);
+ border:0;color:white;padding:13px 20px;
+ border-radius:8px;font-weight:bold;cursor:pointer;
+}
+.container{max-width:950px;margin:auto;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{
+ background:#151d39;padding:23px;border-radius:14px;
+ border:1px solid #303b60;
+}
+.card h3{color:#c4b5fd}
+.card p{color:#c1c9dc;line-height:1.5}
+input,textarea{
+ width:100%;padding:13px;margin:12px 0;
+ border-radius:8px;border:1px solid #455071;
+ background:#0b1229;color:white;font-size:15px;
+}
+textarea{min-height:90px}
+.result{
+ background:#0b1229;padding:15px;border-radius:8px;
+ margin-top:15px;line-height:1.6;white-space:pre-wrap;
+}
+section{margin-bottom:55px}
+footer{text-align:center;padding:30px;color:#aab2ca}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BizPilot AI 🚀</div>
+<nav><a href="#tools">AI Tools</a><a href="#about">About</a></nav>
+</header>
+
+<div class="hero">
+<h1>Your Ideas. <span>Your Business.</span><br>Your Future.</h1>
+<p>Turn your business dreams into real opportunities.<br>
+Your journey to entrepreneurship starts here.</p>
+<a href="#tools"><button>Start Building Your Business</button></a>
+</div>
+
+<div class="container">
+
+<section id="tools">
+<h2>Discover Your Business Potential</h2>
+<div class="cards">
+
+<div class="card">
+<h3>💡 Business Idea Generator</h3>
+<p>Discover business opportunities based on your interests.</p>
+<input id="interest" placeholder="Enter your interests">
+<button onclick="idea()">Generate Ideas</button>
+<div class="result" id="ideaResult">Your ideas will appear here.</div>
+</div>
+
+<div class="card">
+<h3>📊 Business Plan Starter</h3>
+<p>Create a simple starting plan for your business.</p>
+<input id="business" placeholder="Enter your business name">
+<input id="customer" placeholder="Who are your customers?">
+<button onclick="plan()">Create Business Plan</button>
+<div class="result" id="planResult">Your business plan will appear here.</div>
+</div>
+
+<div class="card">
+<h3>📢 Marketing Content Generator</h3>
+<p>Create promotional content for your business.</p>
+<input id="product" placeholder="Enter your product or service">
+<button onclick="marketing()">Generate Content</button>
+<div class="result" id="marketingResult">Your marketing content will appear here.</div>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<h2>Why BizPilot AI?</h2>
+<p style="color:#c1c9dc;line-height:1.8">
+We want to make entrepreneurship easier by giving people
+accessible tools to explore ideas, plan businesses and
+create marketing content.
+</p>
+</section>
+
+</div>
+
+<footer>
+© 2026 BizPilot AI. Your Ideas. Your Business. Your Future.
+</footer>
+
+<script>
+function idea(){
+let x=document.getElementById("interest").value.trim();
+if(!x){alert("Please enter your interests.");return;}
+document.getElementById("ideaResult").innerText=
+"Business opportunities based on "+x+":\n\n"+
+"1. An online service business focused on "+x+".\n"+
+"2. A digital products store related to "+x+".\n"+
+"3. A consulting or education platform about "+x+".\n"+
+"4. A subscription-based service for people interested in "+x+".\n\n"+
+"Research your market and test demand before investing.";
+}
+function plan(){
+let b=document.getElementById("business").value.trim();
+let c=document.getElementById("customer").value.trim();
+if(!b||!c){alert("Please complete both fields.");return;}
+document.getElementById("planResult").innerText=
+"BUSINESS PLAN STARTER\n\n"+
+"Business: "+b+"\n"+
+"Target customers: "+c+"\n\n"+
+"1. Problem: What problem will your business solve?\n"+
+"2. Solution: Describe your product or service.\n"+
+"3. Marketing: Reach customers through social media and partnerships.\n"+
+"4. Revenue: Decide how customers will pay.\n"+
+"5. Next step: Interview potential customers and test your idea.";
+}
+function marketing(){
+let p=document.getElementById("product").value.trim();
+if(!p){alert("Please enter your product or service.");return;}
+document.getElementById("marketingResult").innerText=
+"✨ DISCOVER "+p.toUpperCase()+"!\n\n"+
+"Looking for something that makes life easier?\n"+
+"Discover "+p+" and see how it can help you!\n\n"+
+"Get started today. Contact us to learn more.\n\n"+
+"#Business #Innovation #BizPilotAI";
+}
+</script>
+</body>
+</html>
